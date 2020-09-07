@@ -406,11 +406,12 @@ $  experimental
 
 ```
 The `-l` switch lists the set of existing branches, with the `*` indicating that we are still currently on the *master* branch.  We can switch to the experimental branch using the *checkout* command
+
 ```
 $ git checkout experimental
 ```
-Switched to branch 'experimental'. A shortcut to creating and switching to a new branch is ``` git checkout -b experimental```.
-
+Switched to branch 'experimental'. A shortcut to creating and switching to a new branch is ```git checkout -b experimental```.
+```
 $ git branch -l
 * experimental
   master
@@ -456,7 +457,6 @@ $ git commit -m "git_review - Experimental branch- Extra console message "
 ```
 These changes were only saved to the *experimental* branch.  If we switch back to the *master* branch, we should see our original code.
 ```
-
 $ git checkout master
 Switched to branch 'master'
 $  cat hellogit/Program.cs 
