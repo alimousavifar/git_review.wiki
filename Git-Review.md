@@ -281,7 +281,7 @@ nothing added to commit but untracked files present (use "git add" to track)
 
 ### Ignoring files
 
-Since we ***NEVER*** want to commit our binary and non-essential system dependent files, it is a good idea to tell Git to *always* ignore those folder.  The following is the official list of .gitgnore file (https://github.com/github/gitignore/blob/master/VisualStudio.gitignore). Copy the content of this file and paste it into the .gitignore file.
+Since we ***NEVER*** want to commit our binary and non-essential system dependent files, it is a good idea to tell Git to *always* ignore those folder.  This [link](https://github.com/github/gitignore/blob/master/VisualStudio.gitignore) shows the official list of ignored files in Visual Studio. Copy the content of this file and paste it into the .gitignore file.
 
 
 We can do this by creating a `.gitignore` file and adding it to our repository.
@@ -289,6 +289,7 @@ We can do this by creating a `.gitignore` file and adding it to our repository.
 $ vim .gitignore
 ```
 Copy the list from VisualStudio.gitignore and paste into the .gitignore file. After pasting press `Esc` `:wq!` to save the content to the file.
+```
 $ git add .
 $  git status
 On branch master
