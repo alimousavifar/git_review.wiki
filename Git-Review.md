@@ -370,7 +370,7 @@ index 73f9df3..189ea32 100644
 This is in *diff* syntax, listing the differences between all our files and the last versions committed.  Here it is telling us that the file `hellogit/Program.cs` has one line removed (prefixed with `-`) and one line added (refixed with `+`).  Once we are happy with our changes, we can add them to the staging area, then commit those changes with
 ```
 $ git add .
-$  git commit -m "git_review - change the console message "
+$ git commit -m "git_review - change the console message "
 ```
 
 ### Git Basics Review
@@ -401,7 +401,7 @@ What do you do if you want to experiment with code before being stuck with it?  
 New branches start at the current version, then can continue independently, with their own set of commits.  We are going to start a new branch from here in our little test project called *experimental*:
 ```
 $ git branch experimental 
-$  experimental
+  experimental
 * master
 
 ```
@@ -421,7 +421,7 @@ nothing to commit, working tree clean
 ```
 When listing branches, git now tells us we are on `experimental`, and the Git status message also informs us we are on the *experimental* branch.  Let's modify our code for `Program.cs` and commit to this new branch.
 
-*Program.cs**
+*Program.cs*
 ```
 using System;
   
@@ -523,7 +523,7 @@ For what follows, we are going to be working with the course's remote repository
 
 If you already have a GitHub account, great :).  Students should be able to register with a *student* account, and get a few free private repositories.  If you don't have any more free private repositories available, or if **GitHub** doesn't recognize your student status, I recommend setting up an account at [GitLab.com](gitlab.com).  They promise to always allow an unlimited number of private repositories.
 
-You can think of **GitHub** or **GitLab** as a cloud-storage for the master copy of your repository.  By keeping it up-to-date, you will be able to access your project any time, from anywhere, on any computer, as long as you have internet access.  For this exercise, you will be reading an initial repository for the [amousavi GitHub account](github.com/amousavi).  Since you don't have write-access to this account, you will need to save your work to your own repository hosted somewhere.
+You can think of **GitHub** or **GitLab** as a cloud-storage for the master copy of your repository.  By keeping it up-to-date, you will be able to access your project any time, from anywhere, on any computer, as long as you have internet access.  For this exercise, you will be reading an initial repository for the [alimousavifar GitHub account](https://github.com/alimousavifar).  Since you don't have write-access to this account, you will need to save your work to your own repository hosted somewhere.
 
 ![git remote submission]({{site.url}}/assets/lectures/git/git_remote_submission.png)
 
