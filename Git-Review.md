@@ -87,7 +87,7 @@ We also have a set of actions for manipulating the versions:
 
 ## Why Git?
 
-Git is one of the newer version control systems on the block, having its start around 2005.  In the last few years, its popularity and use has exploded, thanks in part to online cloud storage and hosting providers like [GitHub](https://github.com).  According to [OpenHub](https://www.openhub.net/repositories/compare), Git is now (2017) used by 46% of all open-source projects (or at least of the ones that are tracked by OpenHub, which consist of a list of about 700k).  The next highly-used VCS is *Subversion*, which falls at 41%.  Just a year ago the roles were reversed.  Git is also being adopted by many major commercial companies.  For example, Microsoft is also currently [moving most of its source code over to Git](https://techcrunch.com/2017/05/24/microsoft-now-uses-git-and-gvfs-to-develop-windows/).
+Git is one of the newer version control systems on the block, having its start around 2005.  In the last few years, its popularity and use has exploded, thanks in part to online cloud storage and hosting providers like [GitHub](https://github.com).  According to [OpenHub](https://www.openhub.net/repositories/compare), Git is now (2020) used by 72% of all open-source projects (or at least of the ones that are tracked by OpenHub, which consist of a list of about 700k).  The next highly-used VCS is *Subversion*, which falls at 24%. Git is also being adopted by many major commercial companies.  For example, Microsoft is also currently [moving most of its source code over to Git](https://techcrunch.com/2017/05/24/microsoft-now-uses-git-and-gvfs-to-develop-windows/).
 
 Git differs from Subversion and other older version control systems in that it is *distributed*: everybody who works on a project has a separate copy of the entire repository, including all of its history.  In older systems, there was a single centralized repository, and everyone had to connect to it to get the latest changes or save their new versions.  This meant you always needed to be connected to the server if you wanted the benefits of version control.  With a *distributed version control system* (DVCS), you have a complete local copy of the repository, so can always work locally, offline. If you later want to share your changes, others can either connect directly to you to `pull` your updates, or you can `push` your version to some remote repository.
 
@@ -95,7 +95,7 @@ With the popularity of GitHub and other online hosting providers, it has become 
 
 ## Learn Git by Example
 
-For what follows, we are assuming you have Git installed and have access to a unix-style terminal.  If you don't have Git installed, you can download it from [here](https://git-scm.com/download).  On Windows, this installation will come with "Git Bash" which can be used as the unix-style terminal.  On OSX, you can use the [Terminal](http://www.macworld.co.uk/feature/mac-software/how-use-terminal-on-mac-3608274/) app.
+For what follows, we are assuming you have Git installed and have access to a unix-style terminal.  If you don't have Git installed, you can download it from [here](https://git-scm.com/download).  On Windows, this installation will come with "Git Bash" which can be used as the unix-style terminal.  On OSX, you can use the [Terminal](http://www.macworld.co.uk/feature/mac-software/how-use-terminal-on-mac-3608274/) app. I also recommend [iTerm2](https://iterm2.com/) for Mac users. There are also some nice [git visual integration](https://www.freecodecamp.org/news/jazz-up-your-zsh-terminal-in-seven-steps-a-visual-guide-e81a8fd59a38/) with iTerm2 and Mac Terminal.
 
 We are going to start by creating a small repository from scratch to get you used to the process.  Open the terminal.  It should present you with a prompt that looks something like this:
 ```
@@ -622,7 +622,7 @@ If you look at the contents of your local files, they should now match the updat
 
 So far, we (hopefully) haven't run into any conflicts when pushing or pulling changes.  This is because we only ever modified one file on one machine at a time.  If you are working with collaborators, however, you'll often run into cases where multiple people try to modify the same section of the same file.  If you then try to either push or pull changes to that file, BAM! conflict.
 
-To set up a conflict, choose to modify a particular line in one of the source files.  For instance, change the `Porgram.cs` file to remove the comment on line 17:
+To set up a conflict, choose to modify a particular line in one of the source files.  For instance, change the `Program.cs` file to remove the comment on line 17:
 ```
 Console.WriteLine("Sum of the digits you entered is: " + sum);
 Console.WriteLine("Thank you");
