@@ -714,7 +714,7 @@ $ git mergetool
 ```
 Meld should then present a graphical interface which will allow you to select which changes you want to keep, and which to ignore.
 
-![meld conflict resolution]({{site.url}}/assets/lectures/git/meld.png)
+![meld conflict resolution](https://github.com/alimousavifar/cpen333/blob/master/ubc333.github.io/assets/lectures/git/meld.png)
 
 *Meld presents the conflict and tools for quickly resolving it.  The left pane shows your current local copy, the right the conflicting remote copy, and the center is your working copy where you resolve the conflict.*
 
