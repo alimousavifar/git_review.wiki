@@ -333,7 +333,8 @@ Let's change one of the files.  Our `Program.cs` wasn't very specific, so let's 
 $ vim  hellogit/Program.cs 
 ```
 And change ```Console.WriteLine("Hello World!");``` to ```Console.WriteLine("hellogit");```
-```
+
+
 Or just edit the line in VB user interface and save it. 
 ```
 $  git status              
