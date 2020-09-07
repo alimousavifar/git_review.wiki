@@ -525,7 +525,7 @@ If you already have a GitHub account, great :).  Students should be able to regi
 
 You can think of **GitHub** or **GitLab** as a cloud-storage for the master copy of your repository.  By keeping it up-to-date, you will be able to access your project any time, from anywhere, on any computer, as long as you have internet access.  For this exercise, you will be reading an initial repository for the [alimousavifar GitHub account](https://github.com/alimousavifar).  Since you don't have write-access to this account, you will need to save your work to your own repository hosted somewhere.
 
-![git remote submission]({{site.url}}/assets/lectures/git/git_remote_submission.png)
+![git remote submission](https://github.com/alimousavifar/Binaryfiles/blob/master/submission.png)
 
 *We will* `clone` *a copy of the remote repository from GitHub to create a local copy, modify it, then push our modified version to a new cloud-based storage location*
 
