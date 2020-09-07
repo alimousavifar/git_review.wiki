@@ -394,7 +394,7 @@ $ git commit -m "git_review - change the console message "
 
 What do you do if you want to experiment with code before being stuck with it?  You may also want to keep a copy of the existing code-base in case things fail miserably.  The old-school approach is to make a backup copy of your entire project folder.  With branching, you don't need to do this.  Instead, you can start a new branch, work along in the branch, adding changes/committing versions.  You can easily switch between branches at any point, going to the main (i.e. *master*) branch to see your backed-up code, and back to your *experimental* branch to see your new stuff.
 
-![git branches]({{site.url}}/assets/lectures/git/git_branch.png)
+![git branches](https://github.com/alimousavifar/cpen333/blob/master/ubc333.github.io/assets/lectures/git/git_branch.png)
 
 *Three branches in Git, the experimental branch diverged at some point, but then once the code was tested and ready, its changes were merged back into the master branch.*
 
